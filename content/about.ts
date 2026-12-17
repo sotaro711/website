@@ -19,6 +19,13 @@ export type CareerEntry = {
  */
 export const career: CareerEntry[] = [
   {
+    role: "3daysインターン",
+    org: "株式会社サイバーエージェント",
+    period: "2026.09",
+    description:
+      "「UNIVERSE」に参加。学生2人のチームで、広告配信サーバー（DSP）のパフォーマンス改善と機能追加に取り組んだ。",
+  },
+  {
     role: "インターン",
     org: "株式会社Delight",
     period: "2026.05 — 現在",
